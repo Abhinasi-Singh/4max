@@ -1,0 +1,6 @@
+{
+  "name": "Formax Realty Brokerage",
+  "description": "Real estate landing page for Formax Realty Brokerage",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
